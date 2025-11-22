@@ -38,7 +38,7 @@ class RecipeController extends Controller
         $recipeType->slug = $request->slug;
         $recipeType->save();
 
-        return redirect()->route('admin.recipe-category')->with('success', 'Recipe Type added successfully!');
+        return redirect()->route('admin.recipe-category')->with('success', 'Recipe Category added successfully!');
     }
 
 

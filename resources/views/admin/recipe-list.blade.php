@@ -163,7 +163,7 @@
                   <tbody>
                     <tr>
                       <td class="ms-table-f-w"> <img src="{{ asset('image/' . $recipe->image) }}" alt="people">{{ $recipe->title }}</td>
-                      <td>{{ $recipe->cook_time }}</td>
+                      <td>{{ $recipe->cook_time }} <p>Minutes</p></td>
                       <td>{{ $recipe->category->name }}</td>
                       @foreach($recipe->types as $type)
                       <td>{{ $type->name }}</td>

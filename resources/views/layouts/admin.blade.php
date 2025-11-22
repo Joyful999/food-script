@@ -862,7 +862,7 @@
   @if (session('success'))
         <script>
            Swal.fire({
-           title: "Recipe Added Successfully",
+           title: "Successful",
            icon: "success",
            draggable: true
          });

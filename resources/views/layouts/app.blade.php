@@ -272,9 +272,9 @@
                                     </li>
 
                                     <form method="POST" action="{{ route('logout') }}">
-    @csrf
+    {{-- @csrf
     <button type="submit">Logout</button>
-</form>
+</form> --}}
 
                                 </ul>
                             </div>
