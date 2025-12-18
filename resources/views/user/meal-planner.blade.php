@@ -12,56 +12,7 @@
         </div>
     @endif
 
-    {{-- <form action="{{ route('user.meal-planner-store') }}" method="POST" class="mb-6">
-        @csrf
-        <div class="grid grid-cols-3 gap-4 mb-4">
-
-
-            <select name="day" class="border p-2" required>
-                <option value="">Select Day</option>
-
-                    <option value="Sunday">Sunday</option>
-                    <option value="Monday">Monday</option>
-                    <option value="Tuesday">Tuesday</option>
-                    <option value="Wednessday">Wednessday</option>
-                    <option value="Thursday">Thursday</option>
-                    <option value="Friday">Friday</option>
-                    <option value="Sartuday">Sartuday</option>
-
-            </select>
-
-            <select name="meal_type" class="border p-2" required>
-                <option value="">Select Meal Type</option>
-                @foreach($mealTypes as $type)
-                    <option value="{{ $type }}">{{ $type }}</option>
-                @endforeach
-            </select>
-
-            <input type="text" name="meal_name" placeholder="Enter meal (e.g. Rice & Beans)" class="border p-2" required>
-        </div>
-
-
-
-
-
-
-
-        <button type="submit" class="bg-red-600 text-white px-4 py-2 rounded">Save Meal</button>
-    </form> --}}
-
-    {{-- <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        @foreach($mealplans as $mealplan)
-            <div class="bg-white rounded shadow p-4">
-                <h2 class="text-xl font-semibold mb-2">{{ $mealplan->day }}</h2>
-                @foreach($mealTypes as $type)
-                    <p><strong>{{ $type }}:</strong>
-                        {{ $plans[$mealplan->day]->firstWhere('meal_type', $type)->meal_name ?? 'Not set' }}
-                    </p>
-                @endforeach
-            </div>
-        @endforeach
-    </div> --}}
-
+   
 
 
     <div class="container">
@@ -89,7 +40,7 @@
         <p style="font-size: 18px; margin-bottom: 20px;">Welcome to your <strong>FoodScript Recipe Generator</strong></p>
 
         <form action="{{ route('user.recipe-generator') }}">
-            
+
             <button type="submit" style="background: #e3342f; color: white; border: none; padding: 12px 25px; border-radius: 5px; cursor: pointer; font-size: 16px;">Generate My Recipe</button>
         </form>
     </div>

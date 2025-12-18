@@ -14,68 +14,43 @@
                     data-r-large-dots="false" data-r-extra-large="1" data-r-extra-large-nav="true"
                     data-r-extra-large-dots="false">
                     <div class="ranna-slider-content-layout1">
-                        <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/slider/slide1-1.jpg" alt="Product"></a></figure>
+                        <figure class="item-figure"><a href="#"><img src="/asset/img/slider/Italian Burrata Salad.jpg" alt="Product"></a></figure>
                         <div class="item-content">
-                            <span class="sub-title">SALAD</span>
-                            <h2 class="item-title"><a href="single-recipe1.html">Italiano Salad Mixed</a></h2>
-                            <ul class="item-rating">
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-empty"><i class="fas fa-star"></i></li>
-                                <li><span>9<span> / 10</span></span> </li>
-                            </ul>
-                            <p>More off this less hello salamander lied porpoise much over tightly circa
-                                outside crud mightily rigorouse. </p>
+
+                            <h2 class="item-title"><a href="single-recipe1.html">Italian Buratta Salad</a></h2>
+
+
                             <ul class="entry-meta">
                                 <li><a href="#"><i class="fas fa-clock"></i>15 Mins</a></li>
-                                <li><a href="#"><i class="fas fa-user"></i>by <span>John Martin</span></a></li>
-                                <li><a href="#"><i class="fas fa-heart"></i><span>02</span> Likes</a></li>
+                                <li><a href="#"><i class="fas fa-user"></i><span>Trending</span></a></li>
+
                             </ul>
                         </div>
                     </div>
                     <div class="ranna-slider-content-layout1">
-                        <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/slider/slide1-2.jpg" alt="Product"></a></figure>
+                        <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/slider/Japanese Ramen.jpg" alt="Product"></a></figure>
                         <div class="item-content">
-                            <span class="sub-title">SALAD</span>
-                            <h2 class="item-title"><a href="single-recipe1.html">Italiano Salad Mixed</a></h2>
-                            <ul class="item-rating">
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-empty"><i class="fas fa-star"></i></li>
-                                <li><span>9<span> / 10</span></span> </li>
-                            </ul>
-                            <p>More off this less hello salamander lied porpoise much over tightly circa
-                                outside crud mightily rigorouse. </p>
+
+                            <h2 class="item-title"><a href="single-recipe1.html">Japanese Ramen</a></h2>
+
+
                             <ul class="entry-meta">
-                                <li><a href="#"><i class="fas fa-clock"></i>15 Mins</a></li>
-                                <li><a href="#"><i class="fas fa-user"></i>by <span>John Martin</span></a></li>
-                                <li><a href="#"><i class="fas fa-heart"></i><span>02</span> Likes</a></li>
+                                <li><a href="#"><i class="fas fa-clock"></i>60 Mins</a></li>
+                                <li><a href="#"><i class="fas fa-user"></i> <span>Trending</span></a></li>
+
                             </ul>
                         </div>
                     </div>
                     <div class="ranna-slider-content-layout1">
-                        <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/slider/slide1-3.jpg" alt="Product"></a></figure>
+                        <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/slider/Omelette with Cheese & Spinach.jpg" alt="Product"></a></figure>
                         <div class="item-content">
-                            <span class="sub-title">SALAD</span>
-                            <h2 class="item-title"><a href="single-recipe1.html">Italiano Salad Mixed</a></h2>
-                            <ul class="item-rating">
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-empty"><i class="fas fa-star"></i></li>
-                                <li><span>9<span> / 10</span></span> </li>
-                            </ul>
-                            <p>More off this less hello salamander lied porpoise much over tightly circa
-                                outside crud mightily rigorouse. </p>
+
+                            <h2 class="item-title"><a href="single-recipe1.html">Omelette with Cheese & Spinach</a></h2>
+
                             <ul class="entry-meta">
-                                <li><a href="#"><i class="fas fa-clock"></i>15 Mins</a></li>
-                                <li><a href="#"><i class="fas fa-user"></i>by <span>John Martin</span></a></li>
-                                <li><a href="#"><i class="fas fa-heart"></i><span>02</span> Likes</a></li>
+                                <li><a href="#"><i class="fas fa-clock"></i>10 Mins</a></li>
+                                <li><a href="#"><i class="fas fa-user"></i> <span>Fast</span></a></li>
+
                             </ul>
                         </div>
                     </div>
@@ -100,14 +75,7 @@
                                 <div class="item-content">
                                         <span class="sub-title">{{ $recipe->category->name }}</span>
                                         <h3 class="item-title"><a href="{{route('user.recipe-detail', $recipe->id)}}">{{ $recipe->title }}</a></h3>
-                                        {{-- <ul class="item-rating">
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-empty"><i class="fas fa-star"></i></li>
-                                            <li><span>9<span> / 10</span></span> </li>
-                                        </ul> --}}
+
                                         <ul class="entry-meta">
                                             <li><a href="#"><i class="fas fa-clock"></i>{{ $recipe->cook_time }} Mins</a></li>
                                              @foreach($recipe->types as $type)
@@ -132,33 +100,7 @@
                             <h2 class="item-heading">TRENDING RECIPES</h2>
                         </div>
                         <div class="row">
-                            {{-- <div class="col-12">
-                                <div class="product-box-layout1">
-                                    <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/product/product4.jpg"
-                                                alt="Product"></a></figure>
-                                    <div class="item-content">
-                                        <span class="sub-title">PASTA</span>
-                                        <h2 class="item-title"><a href="single-recipe1.html">Chanterelle and Porcini
-                                                Mushroom Recipes</a></h2>
-                                        <ul class="item-rating">
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-empty"><i class="fas fa-star"></i></li>
-                                            <li><span>9<span> / 10</span></span> </li>
-                                        </ul>
-                                        <p>More off this less hello salamander lied porpoise much over tightly circa
-                                            horse taped so innocuously side crud mightily rigorous plot life. New homes
-                                            in particular are subject.</p>
-                                        <ul class="entry-meta">
-                                            <li><a href="#"><i class="fas fa-clock"></i>15 Mins</a></li>
-                                            <li><a href="#"><i class="fas fa-user"></i>by <span>John Martin</span></a></li>
-                                            <li><a href="#"><i class="fas fa-heart"></i><span>02</span> Likes</a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div> --}}
+
                             @foreach($trendingRecipes as $recipe)
                             <div class="col-md-6 col-sm-6 col-12">
                                 <div class="product-box-layout1">
@@ -167,14 +109,6 @@
                                     <div class="item-content">
                                         <span class="sub-title">{{ $recipe->category->name }}</span>
                                         <h3 class="item-title"><a href="{{route('user.recipe-detail', $recipe->id)}}">{{ $recipe->title }}</a></h3>
-                                        {{-- <ul class="item-rating">
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-empty"><i class="fas fa-star"></i></li>
-                                            <li><span>9<span> / 10</span></span> </li>
-                                        </ul> --}}
 
                                         <ul class="entry-meta">
                                             <li><a href="#"><i class="fas fa-clock"></i>{{ $recipe->cook_time }} Mins</a></li>
@@ -234,21 +168,7 @@ No more guessing what to cook—just tell us what you have, and we’ll serve yo
                                      recipes from around the world, or exploring creative digital dishes, we've got you covered.</p>
                             </div>
                         </div>
-                        {{-- <div class="widget">
-                            <div class="section-heading heading-dark">
-                                <h3 class="item-heading">SUBSCRIBE &amp; FOLLOW</h3>
-                            </div>
-                            <div class="widget-follow-us">
-                                <ul>
-                                    <li class="single-item"><a href="#"><i class="fab fa-facebook-f"></i>LIKE ME ON</a></li>
-                                    <li class="single-item"><a href="#"><i class="fab fa-twitter"></i>LIKE ME</a></li>
-                                    <li class="single-item"><a href="#"><i class="fab fa-linkedin-in"></i>LIKE ME</a></li>
-                                    <li class="single-item"><a href="#"><i class="fab fa-pinterest-p"></i>LIKE ME</a></li>
-                                    <li class="single-item"><a href="#"><i class="fab fa-instagram"></i>LIKE ME</a></li>
-                                    <li class="single-item"><a href="#"><i class="fab fa-youtube"></i>Subscribe</a></li>
-                                </ul>
-                            </div>
-                        </div> --}}
+
                         <div class="widget">
                             <div class="section-heading heading-dark">
                                 <h3 class="item-heading">FAST RECIPES</h3>
@@ -335,14 +255,7 @@ No more guessing what to cook—just tell us what you have, and we’ll serve yo
                             <div class="item-content">
                                 <span class="sub-title">{{ $recipe->category->name }}</span>
                                 <h3 class="item-title"><a href="{{route('user.recipe-detail', $recipe->id)}}">{{ $recipe->title }}</a></h3>
-                                {{-- <ul class="item-rating">
-                                    <li class="star-fill"><i class="fas fa-star"></i></li>
-                                    <li class="star-fill"><i class="fas fa-star"></i></li>
-                                    <li class="star-fill"><i class="fas fa-star"></i></li>
-                                    <li class="star-fill"><i class="fas fa-star"></i></li>
-                                    <li class="star-empty"><i class="fas fa-star"></i></li>
-                                    <li><span>9<span> / 10</span></span> </li>
-                                </ul> --}}
+
                                 <ul class="entry-meta">
                                     <li><a href="#"><i class="fas fa-clock"></i>{{ $recipe->cook_time }} Mins</a></li>
                                     @foreach($recipe->types as $type)
@@ -358,220 +271,7 @@ No more guessing what to cook—just tell us what you have, and we’ll serve yo
             </div>
         </section>
         <!-- Editor’s Choice End Here -->
-        <!-- Popular Recipe Start Here -->
-        {{-- <section class="padding-bottom-45">
-            <div class="container">
-                <div class="row gutters-60">
-                    <div class="col-lg-8">
-                        <div class="section-heading heading-dark">
-                            <h2 class="item-heading">POPULAR RECIPES</h2>
-                        </div>
-                        <div class="row">
-                            <div class="col-xl-12 col-lg-6 col-md-6 col-sm-6 col-12">
-                                <div class="product-box-layout3">
-                                    <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/product/product14.jpg"
-                                                alt="Product"></a></figure>
-                                    <div class="item-content">
-                                        <span class="sub-title">BREAKFAST</span>
-                                        <h3 class="item-title"><a href="single-recipe1.html">Asian Chicken Noodles</a></h3>
-                                        <ul class="item-rating">
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-empty"><i class="fas fa-star"></i></li>
-                                            <li><span>9<span> / 10</span></span> </li>
-                                        </ul>
-                                        <p>Pro sint falli definitiones noel ei verear intellegatpri civibus
-                                            consequat efficiantue.Vestibulum ante ipsum primis in fau
-                                            cibus orci luctus et ultrices posuere cubilia Curae; Nunc
-                                            mattis turpis id aliquet.</p>
-                                        <ul class="entry-meta">
-                                            <li><a href="#"><i class="fas fa-clock"></i>15 Mins</a></li>
-                                            <li><a href="#"><i class="fas fa-user"></i>by <span>John Martin</span></a></li>
-                                            <li><a href="#"><i class="fas fa-heart"></i><span>02</span> Likes</a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-12 col-lg-6 col-md-6 col-sm-6 col-12">
-                                <div class="product-box-layout3">
-                                    <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/product/product15.jpg"
-                                                alt="Product"></a></figure>
-                                    <div class="item-content">
-                                        <span class="sub-title">SEA FOOD</span>
-                                        <h3 class="item-title"><a href="single-recipe1.html">Italiano Salad Mixed</a></h3>
-                                        <ul class="item-rating">
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-empty"><i class="fas fa-star"></i></li>
-                                            <li><span>9<span> / 10</span></span> </li>
-                                        </ul>
-                                        <p>Pro sint falli definitiones noel ei verear intellegatpri civibus
-                                            consequat efficiantue.Vestibulum ante ipsum primis in fau
-                                            cibus orci luctus et ultrices posuere cubilia Curae; Nunc
-                                            mattis turpis id aliquet.</p>
-                                        <ul class="entry-meta">
-                                            <li><a href="#"><i class="fas fa-clock"></i>15 Mins</a></li>
-                                            <li><a href="#"><i class="fas fa-user"></i>by <span>John Martin</span></a></li>
-                                            <li><a href="#"><i class="fas fa-heart"></i><span>02</span> Likes</a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-12 col-lg-6 col-md-6 col-sm-6 col-12">
-                                <div class="product-box-layout3">
-                                    <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/product/product16.jpg"
-                                                alt="Product"></a></figure>
-                                    <div class="item-content">
-                                        <span class="sub-title">SALAD</span>
-                                        <h3 class="item-title"><a href="single-recipe1.html">Maxican Dessert</a></h3>
-                                        <ul class="item-rating">
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-empty"><i class="fas fa-star"></i></li>
-                                            <li><span>9<span> / 10</span></span> </li>
-                                        </ul>
-                                        <p>Pro sint falli definitiones noel ei verear intellegatpri civibus
-                                            consequat efficiantue.Vestibulum ante ipsum primis in fau
-                                            cibus orci luctus et ultrices posuere cubilia Curae; Nunc
-                                            mattis turpis id aliquet.</p>
-                                        <ul class="entry-meta">
-                                            <li><a href="#"><i class="fas fa-clock"></i>15 Mins</a></li>
-                                            <li><a href="#"><i class="fas fa-user"></i>by <span>John Martin</span></a></li>
-                                            <li><a href="#"><i class="fas fa-heart"></i><span>02</span> Likes</a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="d-lg-block d-xl-none col-lg-6 col-md-6 col-sm-6 col-12">
-                                <div class="product-box-layout3">
-                                    <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/product/product14.jpg"
-                                                alt="Product"></a></figure>
-                                    <div class="item-content">
-                                        <span class="sub-title">BREAKFAST</span>
-                                        <h3 class="item-title"><a href="single-recipe1.html">Asian Chicken Noodles</a></h3>
-                                        <ul class="item-rating">
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-fill"><i class="fas fa-star"></i></li>
-                                            <li class="star-empty"><i class="fas fa-star"></i></li>
-                                            <li><span>9<span> / 10</span></span> </li>
-                                        </ul>
-                                        <p>Pro sint falli definitiones noel ei verear intellegatpri civibus
-                                            consequat efficiantue.Vestibulum ante ipsum primis in fau
-                                            cibus orci luctus et ultrices posuere cubilia Curae; Nunc
-                                            mattis turpis id aliquet.</p>
-                                        <ul class="entry-meta">
-                                            <li><a href="#"><i class="fas fa-clock"></i>15 Mins</a></li>
-                                            <li><a href="#"><i class="fas fa-user"></i>by <span>John Martin</span></a></li>
-                                            <li><a href="#"><i class="fas fa-heart"></i><span>02</span> Likes</a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 sidebar-widget-area sidebar-break-md">
-                        <div class="widget">
-                            <div class="section-heading heading-dark">
-                                <h3 class="item-heading">FEATURED ARTICLE</h3>
-                            </div>
-                            <div class="widget-featured-feed">
-                                <div class="rc-carousel nav-control-layout1" data-loop="true" data-items="3"
-                                    data-margin="5" data-autoplay="true" data-autoplay-timeout="5000" data-smart-speed="700"
-                                    data-dots="false" data-nav="true" data-nav-speed="false" data-r-x-small="1"
-                                    data-r-x-small-nav="true" data-r-x-small-dots="false" data-r-x-medium="1"
-                                    data-r-x-medium-nav="true" data-r-x-medium-dots="false" data-r-small="1"
-                                    data-r-small-nav="true" data-r-small-dots="false" data-r-medium="1"
-                                    data-r-medium-nav="true" data-r-medium-dots="false" data-r-large="1"
-                                    data-r-large-nav="true" data-r-large-dots="false" data-r-extra-large="1"
-                                    data-r-extra-large-nav="true" data-r-extra-large-dots="false">
-                                    <div class="featured-box-layout1">
-                                        <div class="item-img">
-                                            <img src="/asset/img/product/product17.jpg" alt="Brand" class="img-fluid">
-                                        </div>
-                                        <div class="item-content">
-                                            <span class="ctg-name">BREAKFAST</span>
-                                            <h4 class="item-title"><a href="single-recipe1.html">Baked Garlic Prawn</a></h4>
-                                            <p>Definitiones noel ei verear intelle
-                                                gatpri civibus consequat area
-                                                refund efficiantue.</p>
-                                        </div>
-                                    </div>
-                                    <div class="featured-box-layout1">
-                                        <div class="item-img">
-                                            <img src="/asset/img/product/product18.jpg" alt="Brand" class="img-fluid">
-                                        </div>
-                                        <div class="item-content">
-                                            <span class="ctg-name">DINNER</span>
-                                            <h4 class="item-title"><a href="single-recipe1.html">Baked Garlic Prawn</a></h4>
-                                            <p>Definitiones noel ei verear intelle
-                                                gatpri civibus consequat area
-                                                refund efficiantue.</p>
-                                        </div>
-                                    </div>
-                                    <div class="featured-box-layout1">
-                                        <div class="item-img">
-                                            <img src="/asset/img/product/product19.jpg" alt="Brand" class="img-fluid">
-                                        </div>
-                                        <div class="item-content">
-                                            <span class="ctg-name">SALAD</span>
-                                            <h4 class="item-title"><a href="single-recipe1.html">Baked Garlic Prawn</a></h4>
-                                            <p>Definitiones noel ei verear intelle
-                                                gatpri civibus consequat area
-                                                refund efficiantue.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="widget">
-                            <div class="section-heading heading-dark">
-                                <h3 class="item-heading">POPULAR TAGS</h3>
-                            </div>
-                            <div class="widget-tag">
-                                <ul>
-                                    <li>
-                                        <a href="#">DESERT</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">CAKE</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">BREAKFAST</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">BURGER</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">DINNER</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">PIZZA</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">SEA FOOD</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">SALAD</a>
-                                    </li>
-                                    <li>
-                                        <a href="#">JUICE</a>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section> --}}
-        <!-- Popular Recipe End Here -->
+
         <!-- Instagram Start Here -->
         <section class="instagram-feed-wrap">
             <div class="instagram-feed-title"><a href="#"><i class="fab fa-instagram"></i>Photo Gallery</a></div>

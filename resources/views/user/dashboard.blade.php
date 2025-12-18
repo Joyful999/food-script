@@ -3,7 +3,7 @@
     <div id="wrapper" class="wrapper">
 
         <!-- Slider Area Start Here -->
-        <section class="ranna-slider-area">
+       <section class="ranna-slider-area">
             <div class="container">
                 <div class="rc-carousel nav-control-layout2" data-loop="true" data-items="30" data-margin="5"
                     data-autoplay="true" data-autoplay-timeout="5000" data-smart-speed="700" data-dots="false"
@@ -14,68 +14,43 @@
                     data-r-large-dots="false" data-r-extra-large="1" data-r-extra-large-nav="true"
                     data-r-extra-large-dots="false">
                     <div class="ranna-slider-content-layout1">
-                        <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/slider/slide1-1.jpg" alt="Product"></a></figure>
+                        <figure class="item-figure"><a href="#"><img src="/asset/img/slider/Italian Burrata Salad.jpg" alt="Product"></a></figure>
                         <div class="item-content">
-                            <span class="sub-title">SALAD</span>
-                            <h2 class="item-title"><a href="single-recipe1.html">Italiano Salad Mixed</a></h2>
-                            <ul class="item-rating">
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-empty"><i class="fas fa-star"></i></li>
-                                <li><span>9<span> / 10</span></span> </li>
-                            </ul>
-                            <p>More off this less hello salamander lied porpoise much over tightly circa
-                                outside crud mightily rigorouse. </p>
+
+                            <h2 class="item-title"><a href="single-recipe1.html">Italian Buratta Salad</a></h2>
+
+
                             <ul class="entry-meta">
                                 <li><a href="#"><i class="fas fa-clock"></i>15 Mins</a></li>
-                                <li><a href="#"><i class="fas fa-user"></i>by <span>John Martin</span></a></li>
-                                <li><a href="#"><i class="fas fa-heart"></i><span>02</span> Likes</a></li>
+                                <li><a href="#"><i class="fas fa-user"></i><span>Trending</span></a></li>
+
                             </ul>
                         </div>
                     </div>
                     <div class="ranna-slider-content-layout1">
-                        <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/slider/slide1-2.jpg" alt="Product"></a></figure>
+                        <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/slider/Japanese Ramen.jpg" alt="Product"></a></figure>
                         <div class="item-content">
-                            <span class="sub-title">SALAD</span>
-                            <h2 class="item-title"><a href="single-recipe1.html">Italiano Salad Mixed</a></h2>
-                            <ul class="item-rating">
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-empty"><i class="fas fa-star"></i></li>
-                                <li><span>9<span> / 10</span></span> </li>
-                            </ul>
-                            <p>More off this less hello salamander lied porpoise much over tightly circa
-                                outside crud mightily rigorouse. </p>
+
+                            <h2 class="item-title"><a href="single-recipe1.html">Japanese Ramen</a></h2>
+
+
                             <ul class="entry-meta">
-                                <li><a href="#"><i class="fas fa-clock"></i>15 Mins</a></li>
-                                <li><a href="#"><i class="fas fa-user"></i>by <span>John Martin</span></a></li>
-                                <li><a href="#"><i class="fas fa-heart"></i><span>02</span> Likes</a></li>
+                                <li><a href="#"><i class="fas fa-clock"></i>60 Mins</a></li>
+                                <li><a href="#"><i class="fas fa-user"></i> <span>Trending</span></a></li>
+
                             </ul>
                         </div>
                     </div>
                     <div class="ranna-slider-content-layout1">
-                        <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/slider/slide1-3.jpg" alt="Product"></a></figure>
+                        <figure class="item-figure"><a href="single-recipe1.html"><img src="/asset/img/slider/Omelette with Cheese & Spinach.jpg" alt="Product"></a></figure>
                         <div class="item-content">
-                            <span class="sub-title">SALAD</span>
-                            <h2 class="item-title"><a href="single-recipe1.html">Italiano Salad Mixed</a></h2>
-                            <ul class="item-rating">
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-fill"><i class="fas fa-star"></i></li>
-                                <li class="star-empty"><i class="fas fa-star"></i></li>
-                                <li><span>9<span> / 10</span></span> </li>
-                            </ul>
-                            <p>More off this less hello salamander lied porpoise much over tightly circa
-                                outside crud mightily rigorouse. </p>
+
+                            <h2 class="item-title"><a href="single-recipe1.html">Omelette with Cheese & Spinach</a></h2>
+
                             <ul class="entry-meta">
-                                <li><a href="#"><i class="fas fa-clock"></i>15 Mins</a></li>
-                                <li><a href="#"><i class="fas fa-user"></i>by <span>John Martin</span></a></li>
-                                <li><a href="#"><i class="fas fa-heart"></i><span>02</span> Likes</a></li>
+                                <li><a href="#"><i class="fas fa-clock"></i>10 Mins</a></li>
+                                <li><a href="#"><i class="fas fa-user"></i> <span>Fast</span></a></li>
+
                             </ul>
                         </div>
                     </div>
@@ -211,7 +186,7 @@ No more guessing what to cook—just tell us what you have, and we’ll serve yo
 
                                         <div class="form-group mb-none">
                                             <button type="submit" class="item-btn">RECIPE GENERATOR</button>
-                                            
+
                                         </div>
                                     </a>
                                 {{-- </form> --}}

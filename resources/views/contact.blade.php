@@ -73,7 +73,8 @@
             </div>
             <div class="contact-box-right">
                 <div class="google-map-wrap-layout1">
-                    <iframe src="https://maps.google.com/maps?q=102.90.101.145&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d102209.20855674933!2d6.922393400489753!3d4.817576557866351!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1069cea39f2c48e3%3A0x53562bdd7d8832db!2sPort%20Harcourt%2C%20Rivers!5e1!3m2!1sen!2sng!4v1766072821455!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    {{-- <iframe src="https://maps.google.com/maps?q=102.90.101.145&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe> --}}
                 </div>
             </div>
         </section>
